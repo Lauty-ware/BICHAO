@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(145deg, #1e3c2c 0%, #2a6e3a 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+body.inicio {
+    background: radial-gradient(circle at 10% 30%, #f5d742, #c78b1e);
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background: rgba(255,255,240,0.95);
+    border-radius: 48px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    overflow: hidden;
+    backdrop-filter: blur(2px);
+    border: 2px solid #ffd966;
+}
+
+.titulo-juego {
+    font-size: 4rem;
+    text-align: center;
+    background: #009c3b;
+    color: #ffdf00;
+    padding: 1rem;
+    text-shadow: 4px 4px 0 #002776;
+    letter-spacing: 4px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 1.2rem;
+    background: #002776;
+    color: white;
+    padding: 0.5rem;
+}
+
+.card-inicio, .game-panel {
+    padding: 2rem;
+}
+
+.destacado {
+    color: #c0392b;
+    font-weight: bold;
+    background: #ffeecc;
+    padding: 0.1rem 0.3rem;
+    border-radius: 12px;
+}
+
+.btn-principal {
+    background: #e67e22;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    padding: 0.8rem 2rem;
+    border-radius: 60px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: transform 0.2s, background 0.2s;
+    width: 100%;
+}
+
+.btn-principal:hover {
+    background: #d35400;
+    transform: scale(1.02);
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    background: #2c3e2b;
+    color: #f9e79f;
+    padding: 0.8rem 1.5rem;
+    border-radius: 60px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.recompensas {
+    background: #fef9e0;
+    border-left: 12px solid #f1c40f;
+    padding: 0.8rem;
+    border-radius: 20px;
+}
+
+.escena {
+    background: #fffaf0;
+    padding: 1.8rem;
+    border-radius: 32px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+button.opcion {
+    background: #f39c12;
+    border: none;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 40px;
+    text-align: left;
+    padding-left: 1.5rem;
+    cursor: pointer;
+    transition: 0.1s linear;
+    color: #1e2a1e;
+}
+
+button.opcion:hover {
+    background: #e67e22;
+    transform: translateX(10px);
+    color: white;
+}
+
+.final-card {
+    text-align: center;
+    background: #fff3e0;
+    padding: 2rem;
+    border-radius: 40px;
+}
+
+.final-card h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.leyenda {
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 1rem;
+    background: #00000044;
+    color: #eee;
+}

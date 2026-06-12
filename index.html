@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BICHAO - Aventura en Brasil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inicio">
+    <div class="container">
+        <h1 class="titulo-juego">🇧🇷 BICHAO 🇧🇷</h1>
+        <p class="subtitulo">Una aventura de elige tu propio camino por los rincones más míticos de Brasil.</p>
+        <div class="card-inicio">
+            <p>🌴 <strong>Objetivo:</strong> Llegar al <span class="destacado">Aeropuerto Internacional</span> antes de que anochezca... o decide tu propio destino.</p>
+            <p>🎒 <strong>Recompensas:</strong> Encuentra objetos legendarios que cambiarán tu suerte.</p>
+            <p>🎭 <strong>5 Finales distintos</strong> – Cada decisión cuenta.</p>
+            <button id="iniciarJuego" class="btn-principal">✈️ COMENZAR AVENTURA ✈️</button>
+        </div>
+        <p class="leyenda">Hecho con ❤️ para los amantes de Brasil y las historias interactivas.</p>
+    </div>
+    <script>
+        document.getElementById('iniciarJuego').addEventListener('click', () => {
+            localStorage.removeItem('bichao_saved_game'); // Reinicia partida nueva
+            window.location.href = 'game.html';
+        });
+    </script>
+</body>
+</html>
